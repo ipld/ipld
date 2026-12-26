@@ -18,10 +18,10 @@ The Data Model describes these data ranges in the abstract.
 
 The Data Model is roughly similar to what you know and expect from JSON --
 but we add a few more critical kinds of data: bytes, and _links_ (which are content-addressable, hash-based links).
-See the [kinds](./kinds/) page for more details on these.
+See the [kinds](./kinds.md) page for more details on these.
 
 Having this understanding of a Data Model lets us do things like specify
-[pathing](./pathing/) and [traversals](./traversal/) over any data which conforms it,
+[pathing](./pathing.md) and [traversals](./traversal.md) over any data which conforms it,
 which lets us write "generic" code to examine and manipulate data in the Data Model.
 
 Then other parts of IPLD specify in more detail how to move data in and out:

@@ -60,9 +60,9 @@ IPLD Schemas are, of course, based on IPLD.
 Because we get to reuse the layers of IPLD's [Data Model](/docs/data-model/) and IPLD's [Codecs](/docs/codecs/),
 IPLD Schemas are a design language that **can be used with many different serial formats**.
 IPLD Schemas also play well with other IPLD features,
-such as always having well-defined [traversal](/docs/data-model/traversal) behaviors for all types,
+such as always having well-defined [traversal](../data-model/traversal.md) behaviors for all types,
 supporting description of documents split across [links](/glossary/#link),
-hosting [ADL signalling](./features/indicating-adls/), and more.
+hosting [ADL signalling](./features/indicating-adls.md), and more.
 
 **IPLD Schemas allow the developer to exist at a point of their own choosing on
 a gradient between "schema-free" and "schema-required" protocols.**

@@ -25,7 +25,7 @@ Paths are also often user-facing -- it's very convenient for applications built 
 Paths vs Path Segments
 ----------------------
 
-Each **path segment** is a [string](../kinds/#string-kind).
+Each **path segment** is a [string](./kinds.md#string-kind).
 
 A **path** is a list of **path segments**.
 

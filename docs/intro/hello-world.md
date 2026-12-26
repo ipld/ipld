@@ -79,7 +79,7 @@ and [Advanced Data Layouts](/docs/advanced-data-layouts/), which let us do thing
 
 ### Up Next
 
-For the next step up in level of details, you can continue with [The Brief Primer](/docs/intro/primer/).
+For the next step up in level of details, you can continue with [The Brief Primer](./primer.md).
 
 Otherwise, you can jump anywhere throughout the docs and specs using the nav menu at the left.
 (If you're on a mobile screen, tap the menu icon at the top left of the page to open the nav menu.)

@@ -37,7 +37,7 @@ It's like putting on a different pair of glasses -- maybe some do
 a better job of making the data legible than others!
 
 Therefore, signalling mechanisms -- things that tell you, or tell an IPLD library,
-when to engage an ADL, and [what ADL to engage](../naming/) --
+when to engage an ADL, and [what ADL to engage](./naming.md) --
 are *also* optional, and by nature, advisory.
 
 We'll talk about some of the various mechanisms a system can use in the next sections.
@@ -112,7 +112,7 @@ type Foobar map {String:String} using ShardMap
 In this example, the declaration `using ShardMap` says that the `Foobar` type will be using an ADL,
 and refers to an `advanced` clause elsewhere in the schema which must finish defining `ShardMap`.
 Then, where the `advanced` clause states the string `"HAMT/v1"`,
-that string is meant to [identify the ADL to use](../naming/).
+that string is meant to [identify the ADL to use](./naming.md).
 (Note that the schema also still states that it expects that type to be a [`map` kind](/docs/schemas/features/typekinds/#map) --
 this is because ADLs "aren't special"; they're just presenting a plain datamodel kind to the schema layer when applied, and the schema layer still needs to turn that into a typekind.
 Or from another justification: a human reading the schema should still know what typekind to expect here even if they have no idea what the ADL implementation is.)
@@ -231,5 +231,5 @@ Signalling that an ADL is to be used at all is half the battle.
 Thereafter, one an IPLD library also has to react to that signal by figuring out what
 ADL algorithm you wanted; getting some code that does it; and then actually applying.
 
-These other steps are covered in the page on [Naming ADLs](../naming/),
-and [Dynamic Loading](../dynamic-loading/).
+These other steps are covered in the page on [Naming ADLs](./naming.md),
+and [Dynamic Loading](./dynamic-loading.md).

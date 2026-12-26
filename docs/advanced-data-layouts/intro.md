@@ -81,9 +81,9 @@ Also, if you're wondering [if ADLs can be composed](#can-adls-be-composed): spoi
 
 Beyond that, more detailed information is available in the other pages of this chapter, namely:
 
-- on [Naming](../naming/)
-- on [Signalling](../signalling/)
-- on [Dynamic Loading](../dynamic-loading/)
+- on [Naming](./naming.md)
+- on [Signalling](./signalling.md)
+- on [Dynamic Loading](./dynamic-loading.md)
 
 ---
 
@@ -109,7 +109,7 @@ but they're not the first thing you need to implement if building a new IPLD lib
 	- ADLs are _codec agnostic_.  Because an ADL's substrate is just Data Model nodes, they can generally be composed with any codec.
 - ADLs and [Schemas](/docs/schemas/) are on approximately the same level...
 	- Neither Schemas nor ADLs depend on the other.
-	- but, Schemas can be useful for _signalling_ when ADLs should be used to handle data ([more on that later](../signalling/#signalling-with-schemas));
+	- but, Schemas can be useful for _signalling_ when ADLs should be used to handle data ([more on that later](./signalling.md#signalling-with-schemas));
 	- and in practice, ADL specifications often include a Schema which describes them, simply for clarity (and ADL implementations might choose use that Schema in their internal code, too).
 - [Traversals](/docs/data-model/traversal/) and [pathing](/docs/data-model/pathing/) work transparently over ADLs (which is part of why ADLs exist and what makes them awesome in the first place)!
 
@@ -150,7 +150,7 @@ Both are optional parts of IPLD.
 Both can be used together or independently.
 
 Schemas can be used to "signal" where to use ADLs in a large forest of data;
-see the [Signalling](../signalling/) page for more on that.
+see the [Signalling](./signalling.md) page for more on that.
 
 
 What ADLs Enable
@@ -234,7 +234,7 @@ and which ADL to actually use on that data.
 We call this "the signalling problem".
 
 This gets quite in depth and has many possible solutions,
-so we explore it in its own page: hop over to [ADL signalling](../signalling/) to learn more.
+so we explore it in its own page: hop over to [ADL signalling](./signalling.md) to learn more.
 
 
 Can ADLs be Composed?

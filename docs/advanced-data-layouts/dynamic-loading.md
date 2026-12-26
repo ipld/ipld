@@ -12,7 +12,7 @@ Advanced Data Layout Dynamic Loading
 To make ADLs run, and process your data, there are two problems that need solving:
 
 1. You have to decide whether to use an ADL on that data, and decide which ADL to use!
-	- There's a separate page about this: we call it [the Signalling problem](../signalling/).
+	- There's a separate page about this: we call it [the Signalling problem](./signalling.md).
 2. You have to have some code that implements that ADL!
 	- That's what this page is about.
 

@@ -9,13 +9,13 @@ Traversal in IPLD
 
 "Traversal" refers to the act of walking over IPLD data.
 
-Traversing a [map](/docs/data-model/kinds/#map-kind) means iterating over its keys and values... and possibly, traversing over those values, recursively.
+Traversing a [map](./kinds.md#map-kind) means iterating over its keys and values... and possibly, traversing over those values, recursively.
 
-Traversing a [list](/docs/data-model/kinds/#list-kind) means iterating over its values... and possibly, traversing over those values, recursively.
+Traversing a [list](./kinds.md#list-kind) means iterating over its values... and possibly, traversing over those values, recursively.
 
 Traversing other kinds of nodes that aren't recursive just means looking at that node.
 
-Traversing a [link](/docs/data-model/kinds/#link-kind) can mean either examining that link, or, *loading* it, resulting in a whole new bunch of nodes which can be traversed.
+Traversing a [link](./kinds.md#link-kind) can mean either examining that link, or, *loading* it, resulting in a whole new bunch of nodes which can be traversed.
 
 
 Traversal is Universal
@@ -24,7 +24,7 @@ Traversal is Universal
 Any IPLD data can be traversed.
 Once data has been loaded into the [Data Model](..) by a [codec](/glossary/#codec),
 the Data Model means we know how to look at the data.
-Since being in the Data Model means we know what _[kind](/docs/data-model/kinds/)_ of data it is,
+Since being in the Data Model means we know what _[kind](./kinds.md)_ of data it is,
 it means we know how to iterate over it... and that means we know how to traverse it, as well as all of its neighboring data.
 
 

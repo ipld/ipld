@@ -39,6 +39,7 @@ With Node.js>=16 installed:
 * Build: `npm run build`
 * Serve locally: `npm run start`
 * Test link integrity: `npm test`
+* Check GitHub-readable source links and their rendered destinations: `npm run test:source-links` (after building)
 * Cleanup: `npm run clean`
 * Review: [open a pull request](https://github.com/ipld/ipld/compare) and tag [@ipld/reviewers](https://github.com/orgs/ipld/teams/reviewers)
 * Publish: Merge to `master` and Fleek will do the rest

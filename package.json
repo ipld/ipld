@@ -5,6 +5,7 @@
   "scripts": {
     "start": "cd .site && eleventy --serve",
     "test": ".site/_tools/hyperlink .site/_output --check-anchors --sources=.",
+    "test:source-links": "node .site/check-source-links.cjs",
     "postinstall": "npm run fetch-hyperlink",
     "fetch-hyperlink": "run-script-os",
     "fetch-hyperlink:darwin": "wget -q https://github.com/untitaker/hyperlink/releases/download/0.1.15/hyperlink-mac-x86_64 -O .site/_tools/hyperlink && chmod +x .site/_tools/hyperlink",

@@ -39,7 +39,7 @@ Here are some quick pair-offs (including with a few concepts that are introduced
 
 #### Nodes vs Kinds
 
-Every node has a "[kind](../kinds/)" property.
+Every node has a "[kind](./kinds.md)" property.
 
 #### Nodes vs Blocks
 
